@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "ecc-open-eft-benchmarks: Paper 6 Verification Suite"
+message: "If you use this benchmark suite, please cite Paper 6 of the Open-EFT Series."
+type: software
+authors:
+  - name: "Open-EFT Series"
+repository-code: "https://github.com/desitter-openeft/ecc-open-eft-benchmarks"
+url: "https://aixiv.science/abs/aixiv.261209.000003"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
