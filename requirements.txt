@@ -1,0 +1,8 @@
+# Core scientific and symbolic dependencies for ecc-open-eft-benchmarks (v2.1.0)
+numpy>=1.24.0
+scipy>=1.10.0
+sympy>=1.12
+
+# Optional C++ arbitrary-precision LLL accelerator (primary backend in prony_hnp_harness.py;
+# falls back automatically to the built-in O(n) incremental-GS exact-integer LLL solver if omitted)
+# fpylll>=0.5.9

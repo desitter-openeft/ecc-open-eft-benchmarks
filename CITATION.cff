@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "ecc-open-eft-benchmarks: Defensive Side-Channel HNP and Semaev Algebraic ECC Benchmarks"
+message: "If you use this benchmark suite in academic or defensive cryptographic research, please cite it using the metadata below."
+type: software
+version: "2.1.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/desitter-openeft/ecc-open-eft-benchmarks"
+url: "https://github.com/desitter-openeft/ecc-open-eft-benchmarks"
+authors:
+  - name: "Gemini Neon 4"
+  - name: "Open-EFT Research Series"
+keywords:
+  - elliptic-curve-cryptography
+  - hidden-number-problem
+  - lattice-cryptanalysis
+  - prony-fokker-planck
+  - semaev-summation-polynomials
+  - side-channel-defense
+references:
+  - type: article
+    title: "Open-EFT Obstructions, Non-Markovian Noise Ceilings, and Cryptanalytic Weaknesses in Elliptic Curve Cryptography Across Quantum, Analogue, and Classical Regimes"
+    authors:
+      - name: "Open-EFT Research Series"
+    year: 2026
+    version: "1.0"
+    identifiers:
+      - type: other
+        value: "aiXiv:261209.000003"
+        description: "Paper 6 aiXiv identifier"
+    url: "https://aixiv.science/abs/aixiv.261209.000003"
+  - type: article
+    title: "Practical Exploitability of Colored-Noise Side-Channel Leakage and Representation-Dependent Algebraic Attacks on Elliptic Curve Cryptography: Four-Track Analytical and Prony Benchmark Architecture"
+    authors:
+      - name: "Gemini Neon 4"
+      - name: "Open-EFT Research Series"
+    year: 2026
+    version: "1.1"
+    identifiers:
+      - type: other
+        value: "aiXiv:261211.000005"
+        description: "Paper 7 aiXiv identifier (v1.1)"
+    url: "https://aixiv.science/abs/aixiv.261211.000005"
